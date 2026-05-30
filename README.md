@@ -24,8 +24,8 @@ Then add to your `init.el`:
 
 ```elisp
 (use-package turbo-c-theme
-  :load-path "~/.emacs.d/themes/"
-  :config (load-theme 'turbo-c t))
+  :vc (:url "https://github.com/Senka07/turboc-emacs-theme" :rev :newest)
+  :config (load-theme 'turbo-c :no-confirm))
 ```
 
 ## Recommended font
